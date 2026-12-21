@@ -81,13 +81,13 @@ window.MENU = [
         { item: "Pecans",                    amount: "¼ cup",   aisle: "pantry" },
         { item: "Honey",                     amount: "1 tbsp",  aisle: "pantry" },
         { item: "Fresh rosemary",            amount: "1 sprig", aisle: "produce" },
-        { item: "Crackers or sliced baguette",                  aisle: "bakery" },
+        { item: "Baguette",                  amount: "1",       aisle: "bakery" },
       ],
       recipe: [
         "Wednesday, cranberry sauce: simmer the cranberries, sugar, orange zest, and the orange's juice plus water to make ½ cup, stirring, until most berries burst and it thickens, about 10 min. It sets more as it cools. Jar and chill (keeps 1–2 weeks). You'll have extra.",
         "Christmas Day: set the brie in a small baking dish and score a shallow crosshatch on top. Spoon about ⅓ cup cranberry sauce over, then scatter the pecans and a few rosemary needles.",
         "Bake on the upper rack next to the ham at 325° for 15–20 min (11:40–noon), until the sides feel soft and the middle is just about to ooze.",
-        "Drizzle with honey and put it out with crackers or baguette while the ham rests and the sides roast.",
+        "Drizzle with honey and put it out with sliced baguette for dipping while the ham rests and the sides roast.",
       ] },
   ]},
   { course: "Main", dishes: [
