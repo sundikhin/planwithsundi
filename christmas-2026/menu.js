@@ -91,8 +91,8 @@ window.MENU = [
       ] },
   ]},
   { course: "Main", dishes: [
-    { name: "Spiced holiday ham", who: "sundi", feature: true,
-      note: "fennel, black pepper + chili crust",
+    { name: "Christmas ham", who: "sundi", feature: true,
+      note: "fennel + black pepper crust",
       meta: "~9.5 lb bone-in half ham, fully cooked (Snake River Farms, in the freezer) · roasting pan · 325° to 140° inside, about 2–2½ hrs",
       source: { label: "Rub: Alison Roman — Holiday Ham with Many Mustards (ham only)", url: "https://www.alisoneroman.com/recipes/holiday-ham-with-many-mustards/" },
       tasks: [
@@ -239,9 +239,9 @@ window.MENU = [
 window.OVEN = {
   dinner: "13:00",
   steps: [
-    { at: -255, title: "Ham prep", dish: "Spiced holiday ham", text: "Out of the fridge. Score it and rub on the spice mix." },
+    { at: -255, title: "Ham prep", dish: "Christmas ham", text: "Out of the fridge. Score it and rub on the spice mix." },
     { at: -225, temp: 325, text: "Preheat. Ham flat side down in the roasting pan, low rack." },
-    { at: -210, until: -60, dish: "Spiced holiday ham", text: "In uncovered at 9:30, basting now and then. Start checking the temp at 11:00; tent with foil if it's getting dark. Out at 140° (~noon, could be 11:15–12:15), tent loosely, rest." },
+    { at: -210, until: -60, dish: "Christmas ham", text: "In uncovered at 9:30, basting now and then. Start checking the temp at 11:00; tent with foil if it's getting dark. Out at 140° (~noon, could be 11:15–12:15), tent loosely, rest." },
     { at: -205, until: -165, title: "Prep while the ham roasts", text: "Halve the potatoes and hold them in cold water; chop the rosemary (carrots are already cut). Blanch the green beans, ice bath, dry, chill. Chop the herbs for the gravy. Assemble the mac and cheese (unbaked), cover, fridge." },
     { at: -110, until: -60, dish: "Roasted carrots", optional: true, text: "If they fit: into the ham's pan, around the ham, 40–50 min. Out with the ham." },
     { at: -100, until: -60, dish: "Mac and cheese", optional: true, text: "Gentler option instead of 12:10: bake at 325° alongside the ham, ~40 min. It sits longer before serving." },
