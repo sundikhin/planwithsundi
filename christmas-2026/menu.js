@@ -198,12 +198,11 @@ window.MENU = [
     { name: "Garlicky skillet green beans", who: "sundi",
       meta: "Blanched, then charred in a big skillet with garlic",
       tasks: [
-        { day: "thu", text: "trim the beans; bag and chill" },
         { day: "fri", text: "~9:30 while the ham roasts: blanch, ice bath, dry, chill" },
         { day: "fri", text: "12:20: char in the skillet with garlic" },
       ],
       ingredients: [
-        { item: "Green beans",   amount: "2 lb",     aisle: "produce" },
+        { item: "Green beans, pre-trimmed", amount: "2 lb",     aisle: "produce" },
         { item: "Garlic",        amount: "6 cloves", aisle: "produce" },
         { item: "Olive oil",     amount: "3 tbsp",   aisle: "pantry" },
         { item: "Kosher salt",                       aisle: "pantry" },
