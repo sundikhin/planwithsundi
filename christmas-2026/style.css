@@ -367,7 +367,7 @@ button.oven-dish::after { content: none; }
 
 .oven-row.is-now .oven-time { color: var(--berry); }
 .oven-row.is-now .oven-body { border-color: var(--berry); box-shadow: 0 0 0 1px var(--berry); }
-.oven-row.is-now .oven-time::after { content: " now"; font-weight: 500; }
+.oven-row.is-now .oven-time::after { content: "now"; display: block; font-weight: 700; }
 
 @media (max-width: 30rem) {
   .oven::before { left: 4.9rem; }
